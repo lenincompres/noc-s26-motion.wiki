@@ -1,3 +1,3 @@
 ### Assignments
 
-* [Assignment 1](ITP-Assignment-1) - random
+* [Assignment 1](IMA-Assignment-1) - random
