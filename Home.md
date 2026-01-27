@@ -1,4 +1,3 @@
-# Assigments:
+### Assignments
 
-## Session 1 :  Randomness
-- Name, [project name](Link)
+* [Assignment 1](ITP-Assignment-1) - random
