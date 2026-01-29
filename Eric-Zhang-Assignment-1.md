@@ -1,1 +1,1 @@
-github link [https://github.com/Escapeyuki/Nature-of-Code-Motion.git](url)
+[github link](https://github.com/Escapeyuki/Nature-of-Code-Motion.git)
