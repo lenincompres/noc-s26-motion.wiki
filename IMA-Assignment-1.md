@@ -7,4 +7,4 @@
 * Clara Yue - [Squirming Worms](https://www.notion.so/1-Squirming-Worms-Random-Walker-2f78291e505c80e691a4fdb432ce3919?source=copy_link)
 * Sam LaChapelle [3D Walker](https://slime-horse-099.notion.site/Random-Walker-3D-2f6cc20f81df803dafe6fa6473f2212e?source=copy_link)
 * Eric Zhang [Assignment 1](https://github.com/Escapeyuki/Nature-of-Code-Motion.git)
-* Tianai Bi [Assignment 1](https://www.notion.so/Random-Walker-Abstract-Flowers-2f779b6c2a60805185bae09d151ef734?source=copy_link)
+* Tianai Bi [Abstract Flowers](https://www.notion.so/Random-Walker-Abstract-Flowers-2f779b6c2a60805185bae09d151ef734?source=copy_link)
