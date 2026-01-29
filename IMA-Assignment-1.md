@@ -4,3 +4,4 @@
 
 Your Name - [Assignment Title](https://github.com/lenincompres/noc-syllabus-s26/wiki/url)
 Kelly Yang - [Mouse, Cat, Cheese](https://www.notion.so/Week-1-Random-Walker-2f2edbeee87f80159a49e66682603431?source=copy_link)
+Clara Yue - [Squirming Worms] (https://www.notion.so/1-Squirming-Worms-Random-Walker-2f78291e505c80e691a4fdb432ce3919?source=copy_link)
