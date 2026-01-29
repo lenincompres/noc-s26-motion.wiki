@@ -8,3 +8,4 @@
 * Sam LaChapelle [3D Walker](https://slime-horse-099.notion.site/Random-Walker-3D-2f6cc20f81df803dafe6fa6473f2212e?source=copy_link)
 * Eric Zhang [Assignment 1](https://github.com/Escapeyuki/Nature-of-Code-Motion.git)
 * Tianai Bi [Abstract Flowers](https://www.notion.so/Random-Walker-Abstract-Flowers-2f779b6c2a60805185bae09d151ef734?source=copy_link)
+* Emily Jiang - [Greedy walker] (https://github.com/lenincompres/noc-syllabus-s26.wiki.git)
