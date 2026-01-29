@@ -6,3 +6,4 @@
 * Kelly Yang - [Mouse, Cat, Cheese](https://www.notion.so/Week-1-Random-Walker-2f2edbeee87f80159a49e66682603431?source=copy_link)
 * Clara Yue - [Squirming Worms](https://www.notion.so/1-Squirming-Worms-Random-Walker-2f78291e505c80e691a4fdb432ce3919?source=copy_link)
 * Sam LaChapelle [3D Walker](https://slime-horse-099.notion.site/Random-Walker-3D-2f6cc20f81df803dafe6fa6473f2212e?source=copy_link)
+* Eric Zhang [Assignment 1](https://github.com/Escapeyuki/Nature-of-Code-Motion.git)
