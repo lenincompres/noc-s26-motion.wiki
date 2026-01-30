@@ -9,3 +9,4 @@
 * Eric Zhang [Assignment 1](https://github.com/Escapeyuki/Nature-of-Code-Motion.git)
 * Tianai Bi [Abstract Flowers](https://www.notion.so/Random-Walker-Abstract-Flowers-2f779b6c2a60805185bae09d151ef734?source=copy_link)
 * Emily Jiang - [Greedy walker](https://github.com/lenincompres/noc-syllabus-s26.wiki.git)
+* Minhao Chen - [Fire Test](https://www.notion.so/2f76f9c73d0b80548f68f6751a050858?source=copy_link)
