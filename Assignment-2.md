@@ -4,3 +4,4 @@
 
 * Name - [Assignment name](url)
 * Sam LaChapelle - [Walkers that Crash Your Computer](https://slime-horse-099.notion.site/Walkers-that-Crash-Your-Computer-2facc20f81df80f795c8c0d0061b45c8?source=copy_link)
+* Kelly Yang - [Mouse, Cat, Cheese Plus](https://www.notion.so/Week-2-Perlin-Noise-2fcedbeee87f80dd8caee70e0dda804e?source=copy_link)
