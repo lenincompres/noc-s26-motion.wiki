@@ -7,4 +7,4 @@
 * Kelly Yang - [Mouse, Cat, Cheese Plus](https://www.notion.so/Week-2-Perlin-Noise-2fcedbeee87f80dd8caee70e0dda804e?source=copy_link)
 * Genesis Reyes - Assignment 2
 * Minnie Yu - [Worley Noise](https://www.notion.so/Worley-Noise-2fdd458793cf805cb37ef19ea2a74e72?source=copy_link)
-* Emily Jiang - [Multiple Greedy Walkers](https://www.notion.so/Multiple-Greedy-Walkers-Emily-Jiang-2fee5994cbce801e9abfc0600a79bb7b?source=copy_link)
+* Emily Jiang - [Multiple Greedy Walkers+Perlin Noise Four-leaf clover](https://www.notion.so/Multiple-Greedy-Walkers-Emily-Jiang-2fee5994cbce801e9abfc0600a79bb7b?source=copy_link)
