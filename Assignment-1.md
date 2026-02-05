@@ -10,3 +10,4 @@
 * Tianai Bi [Abstract Flowers](https://www.notion.so/Random-Walker-Abstract-Flowers-2f779b6c2a60805185bae09d151ef734?source=copy_link)
 * Emily Jiang - [Greedy walker](https://github.com/lenincompres/noc-syllabus-s26.wiki.git)
 * Minhao Chen - [Flame Test](https://www.notion.so/2f76f9c73d0b80548f68f6751a050858?source=copy_link)
+* Theodore Hua - [Random Root Spreading](https://ubiquitous-teal-462.notion.site/Assignment-1-Random-2f7115d8337080a6b7d3db332a91c2f4?source=copy_link)
