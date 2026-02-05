@@ -14,3 +14,4 @@
 * Clara Yue - [HETEROCHROMIA](https://www.notion.so/2-HETEROCHROMIA-Perlin-Noise-2fe8291e505c807781b2d2977812800e?source=copy_link)
 * Tianai Bi - [Blob Paintbrush](https://www.notion.so/Noise-Blob-Paintbrush-2fe79b6c2a6080978a6ef0675c173168?source=copy_link)
 * Ariel Liu - [Bird and the honey](https://www.notion.so/ariel-week2-assignment-2fe36cec8a2380cb925afbf197c7d2d6?source=copy_link)
+* Minhao Chen - [Flame test +](https://www.notion.so/2f76f9c73d0b80548f68f6751a050858?source=copy_link)
