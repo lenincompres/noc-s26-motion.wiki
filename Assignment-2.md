@@ -12,3 +12,4 @@
 * Theodore Hua - [Windows Error Walker](https://ubiquitous-teal-462.notion.site/Assignment-2-Windows-walker-2fe115d83370801caf4dfec890ba750a?source=copy_link)
 
 * Clara Yue - [HETEROCHROMIA](https://www.notion.so/2-HETEROCHROMIA-Perlin-Noise-2fe8291e505c807781b2d2977812800e?source=copy_link)
+* Tianai Bi - [Blob Paintbrush] (https://www.notion.so/Noise-Blob-Paintbrush-2fe79b6c2a6080978a6ef0675c173168?source=copy_link)
