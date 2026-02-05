@@ -8,3 +8,4 @@
 * Genesis Reyes - [cute plant](https://www.notion.so/Cute-Plant-adaptation-2f482bfdb16b81de8dfde0bbb0b2960b?source=copy_link)
 * Minnie Yu - [Worley Noise](https://www.notion.so/Worley-Noise-2fdd458793cf805cb37ef19ea2a74e72?source=copy_link)
 * Emily Jiang - [Multiple Greedy Walkers+Perlin Noise Four-leaf clover](https://www.notion.so/Multiple-Greedy-Walkers-Emily-Jiang-2fee5994cbce801e9abfc0600a79bb7b?source=copy_link)
+* Eric Zhang - [Dynamic Abstract](https://www.notion.so/Assignment-2-2feeba48fec480228ceec44fce9265ea?source=copy_link)
