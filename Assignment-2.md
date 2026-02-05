@@ -10,6 +10,7 @@
 * Emily Jiang - [Multiple Greedy Walkers+Perlin Noise Four-leaf clover](https://www.notion.so/Multiple-Greedy-Walkers-Emily-Jiang-2fee5994cbce801e9abfc0600a79bb7b?source=copy_link)
 * Eric Zhang - [Dynamic Abstract](https://www.notion.so/Assignment-2-2feeba48fec480228ceec44fce9265ea?source=copy_link)
 * Theodore Hua - [Windows Error Walker](https://ubiquitous-teal-462.notion.site/Assignment-2-Windows-walker-2fe115d83370801caf4dfec890ba750a?source=copy_link)
+* Victoria Belandria - [https://www.notion.so/PART-2-Exploring-Randomness-on-p5js-Walker-ft-Noise-2feadab656c18019ba10f931fe25c12e?source=copy_link]
 
 * Clara Yue - [HETEROCHROMIA](https://www.notion.so/2-HETEROCHROMIA-Perlin-Noise-2fe8291e505c807781b2d2977812800e?source=copy_link)
 * Tianai Bi - [Blob Paintbrush](https://www.notion.so/Noise-Blob-Paintbrush-2fe79b6c2a6080978a6ef0675c173168?source=copy_link)
