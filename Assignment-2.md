@@ -9,3 +9,4 @@
 * Minnie Yu - [Worley Noise](https://www.notion.so/Worley-Noise-2fdd458793cf805cb37ef19ea2a74e72?source=copy_link)
 * Emily Jiang - [Multiple Greedy Walkers+Perlin Noise Four-leaf clover](https://www.notion.so/Multiple-Greedy-Walkers-Emily-Jiang-2fee5994cbce801e9abfc0600a79bb7b?source=copy_link)
 * Eric Zhang - [Dynamic Abstract](https://www.notion.so/Assignment-2-2feeba48fec480228ceec44fce9265ea?source=copy_link)
+* Theodore Hua - [Windows Error Walker](https://ubiquitous-teal-462.notion.site/Assignment-2-Windows-walker-2fe115d83370801caf4dfec890ba750a?source=copy_link)
