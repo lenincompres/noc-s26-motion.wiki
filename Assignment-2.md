@@ -5,6 +5,6 @@
 * Name - [Assignment name](url)
 * Sam LaChapelle - [Walkers that Crash Your Computer](https://slime-horse-099.notion.site/Walkers-that-Crash-Your-Computer-2facc20f81df80f795c8c0d0061b45c8?source=copy_link)
 * Kelly Yang - [Mouse, Cat, Cheese Plus](https://www.notion.so/Week-2-Perlin-Noise-2fcedbeee87f80dd8caee70e0dda804e?source=copy_link)
-* Genesis Reyes - [Cute Plant] (https://www.notion.so/Cute-Plant-adaptation-2f482bfdb16b81de8dfde0bbb0b2960b?source=copy_link)
+* Genesis Reyes - [cute plant](https://www.notion.so/Cute-Plant-adaptation-2f482bfdb16b81de8dfde0bbb0b2960b?source=copy_link)
 * Minnie Yu - [Worley Noise](https://www.notion.so/Worley-Noise-2fdd458793cf805cb37ef19ea2a74e72?source=copy_link)
 * Emily Jiang - [Multiple Greedy Walkers+Perlin Noise Four-leaf clover](https://www.notion.so/Multiple-Greedy-Walkers-Emily-Jiang-2fee5994cbce801e9abfc0600a79bb7b?source=copy_link)
