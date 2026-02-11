@@ -13,3 +13,4 @@
 * Theodore Hua - [Random Root Spreading](https://ubiquitous-teal-462.notion.site/Assignment-1-Random-2f7115d8337080a6b7d3db332a91c2f4?source=copy_link)
 * Victoria Belandria - [Random Flyer](https://www.notion.so/Exploring-Randomness-on-p5js-Walker-2fdadab656c180d79b0fc71a1ac7c4b4?source=copy_link)
 * Ariel Liu - [Random jellyfish in the ocean](https://www.notion.so/ariel-week1-assignment-2f736cec8a238082894cc64a6715ff76?source=copy_link)
+* Minnie Yu - [Fly Swatter](https://www.notion.so/Random-Walker-Fly-Swatter-302d458793cf80a98f1ec019e63fd74e?v=302d458793cf805babd7000cddb4a4af&source=copy_link)
