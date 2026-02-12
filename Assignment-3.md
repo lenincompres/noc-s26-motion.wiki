@@ -7,3 +7,5 @@
 * Sam - [Dodge the Balls](https://slime-horse-099.notion.site/Dodge-the-Balls-301cc20f81df802b9ea3ea676cbfe6c1?source=copy_link)
 * Kelly - [Planetary Attraction](https://www.notion.so/Week-3-Vectors-303edbeee87f8085aaa4f86550811a60?source=copy_link)
 * Minnie - [Apple Picking with a bug](https://www.notion.so/Vectors-304d458793cf806b938bfa6b37ced0ff?v=302d458793cf805babd7000cddb4a4af&source=copy_link)
+* Ariel - [Flying honey and bathing duck](https://www.notion.so/ariel-week3-assignment-30536cec8a2380b49fd3faac98a983f2?source=copy_link)
+
