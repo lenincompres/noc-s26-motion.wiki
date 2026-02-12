@@ -11,3 +11,4 @@
 * Emily - [Physical synthesis 2048](https://www.notion.so/N-Assignment-3-Emily-Jiang-304e5994cbce80adb7fbf921c058ac7a?source=copy_link)
 * Theodore - [Viruses on Windows](https://ubiquitous-teal-462.notion.site/Assignment-3-Windows-viruses-305115d8337080a1a46cc8bddcf806ec?source=copy_link)
 * Eric - [Dynamic Abstraction updated](https://www.notion.so/Assignment-3-305eba48fec480aa906dcbdf301dba22?source=copy_link)
+* Clara - [Snaking Dandelions](https://www.notion.so/3-Snaking-Dandelions-Vectors-Scalars-3048291e505c80c3bc64dde2a4f45462?source=copy_link)
