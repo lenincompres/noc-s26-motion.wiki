@@ -14,3 +14,4 @@
 * Clara - [Snaking Dandelions](https://www.notion.so/3-Snaking-Dandelions-Vectors-Scalars-3048291e505c80c3bc64dde2a4f45462?source=copy_link)
 * Genesis - [New butterflies](https://www.notion.so/Vectors-2f782bfdb16b80d9bf87fa601cc05bce?source=copy_link)
 * Minhao - [star system](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
+* Tianai - [Geometric Fabric](https://www.notion.so/Vectors-Geometric-Fabric-30579b6c2a60802cba38efcb0f7ec03b?source=copy_link)
