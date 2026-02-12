@@ -9,5 +9,5 @@
 * Minnie - [Apple Picking with a bug](https://www.notion.so/Vectors-304d458793cf806b938bfa6b37ced0ff?v=302d458793cf805babd7000cddb4a4af&source=copy_link)
 * Ariel - [Flying honey and bathing duck](https://www.notion.so/ariel-week3-assignment-30536cec8a2380b49fd3faac98a983f2?source=copy_link)
 * Emily - [Physical synthesis 2048](https://www.notion.so/N-Assignment-3-Emily-Jiang-304e5994cbce80adb7fbf921c058ac7a?source=copy_link)
-* Thedore - [Viruses on Windows](https://ubiquitous-teal-462.notion.site/Assignment-3-Windows-viruses-305115d8337080a1a46cc8bddcf806ec?source=copy_link)
+* Theodore - [Viruses on Windows](https://ubiquitous-teal-462.notion.site/Assignment-3-Windows-viruses-305115d8337080a1a46cc8bddcf806ec?source=copy_link)
 * Eric - [Dynamic Abstraction updated](https://www.notion.so/Assignment-3-305eba48fec480aa906dcbdf301dba22?source=copy_link)
