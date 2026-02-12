@@ -13,3 +13,4 @@
 * Eric - [Dynamic Abstraction updated](https://www.notion.so/Assignment-3-305eba48fec480aa906dcbdf301dba22?source=copy_link)
 * Clara - [Snaking Dandelions](https://www.notion.so/3-Snaking-Dandelions-Vectors-Scalars-3048291e505c80c3bc64dde2a4f45462?source=copy_link)
 * Genesis - [New butterflies](https://www.notion.so/Vectors-2f782bfdb16b80d9bf87fa601cc05bce?source=copy_link)
+* Minhao - [star system](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
