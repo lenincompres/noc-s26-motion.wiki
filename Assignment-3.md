@@ -8,4 +8,5 @@
 * Kelly - [Planetary Attraction](https://www.notion.so/Week-3-Vectors-303edbeee87f8085aaa4f86550811a60?source=copy_link)
 * Minnie - [Apple Picking with a bug](https://www.notion.so/Vectors-304d458793cf806b938bfa6b37ced0ff?v=302d458793cf805babd7000cddb4a4af&source=copy_link)
 * Ariel - [Flying honey and bathing duck](https://www.notion.so/ariel-week3-assignment-30536cec8a2380b49fd3faac98a983f2?source=copy_link)
+* Emily - [Physical synthesis 2048](https://www.notion.so/N-Assignment-3-Emily-Jiang-304e5994cbce80adb7fbf921c058ac7a?source=copy_link)
 
