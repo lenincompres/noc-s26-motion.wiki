@@ -6,3 +6,4 @@
 * Ariel Liu - [flying galaxies](https://www.notion.so/ariel-week4-assignment-30636cec8a23806fa0eedac5772746fb?source=copy_link)
 * Minhao Chen - [2D star system 2](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
 * Emily Jiang - [Dreamy Flowing Particles](https://www.notion.so/N-Assignment-4-Emily-Jiang-30be5994cbce80a28fc3c39d3836c32f?source=copy_link)
+* Sam LaChapelle - [Bouncing Balloon](https://slime-horse-099.notion.site/Bouncing-Balloon-30bcc20f81df80ebb131cfaf505884ec?source=copy_link)
