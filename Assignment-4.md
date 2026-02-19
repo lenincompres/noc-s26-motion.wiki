@@ -13,3 +13,4 @@
 * Clara Yue - [THE OOGLY MOOGLYS](https://www.notion.so/The-Oogly-Mooglys-Forces-30c8291e505c80aa9f89ddecabe2b49c?source=copy_link)
 * Genesis [Falling Leaves](https://www.notion.so/Falling-Leaves-30c82bfdb16b80758666e7a294e938fc?source=copy_link)
 * Eric [Ballon](https://www.notion.so/Assignment-4-30ceba48fec4803ba401c89826e2b82d?source=copy_link)
+* Tianai Bi - [Paper Planes](https://www.notion.so/Forces-I-Paper-Planes-30c79b6c2a6080e09749c90b4c6ca511?source=copy_link)
