@@ -8,3 +8,4 @@
 * Emily Jiang - [Dreamy Flowing Particles](https://www.notion.so/N-Assignment-4-Emily-Jiang-30be5994cbce80a28fc3c39d3836c32f?source=copy_link)
 * Sam LaChapelle - [Bouncing Balloon](https://slime-horse-099.notion.site/Bouncing-Balloon-30bcc20f81df80ebb131cfaf505884ec?source=copy_link)
 * Kelly Yang - [Pockets of Motion](https://www.notion.so/Week-4-Forces-308edbeee87f80898827ec5ac4c77468?source=copy_link)
+* Minnie Yu - [Balloon that keeps floating](https://www.notion.so/Balloons-that-flows-into-space-30cd458793cf80c187c2e25e037b49fe?source=copy_link)
