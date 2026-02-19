@@ -10,3 +10,4 @@
 * Kelly Yang - [Pockets of Motion](https://www.notion.so/Week-4-Forces-308edbeee87f80898827ec5ac4c77468?source=copy_link)
 * Minnie Yu - [Balloon that keeps floating](https://www.notion.so/Balloons-that-flows-into-space-30cd458793cf80c187c2e25e037b49fe?source=copy_link)
 * Theodore Hua - [Rubber ducks](https://ubiquitous-teal-462.notion.site/Assignment-4-Rubber-Duck-30c115d8337080fc9973dc65f8b623d9?source=copy_link)
+* Clara Yue - [THE OOGLY MOOGLYS](https://www.notion.so/The-Oogly-Mooglys-Forces-30c8291e505c80aa9f89ddecabe2b49c?source=copy_link)
