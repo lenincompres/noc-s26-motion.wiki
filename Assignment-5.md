@@ -8,3 +8,4 @@
 * Ariel Liu - [Baby slime](https://www.notion.so/ariel-week-5-assignment-31336cec8a2380b18bffe94b4b9cffbe?source=copy_link
 )
 * Tianai Bi - [Dandelion](https://www.notion.so/Force-II-Dandelion-31379b6c2a6080ea85a9c944d54e77b0?source=copy_link)
+* Genesis [tornado](https://www.notion.so/New-Post-31382bfdb16b800388dbec7882725dca?source=copy_link)
