@@ -7,3 +7,4 @@
 * Minhao Chen - [star system 2.1](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
 * Ariel Liu - [Baby slime](https://www.notion.so/ariel-week-5-assignment-31336cec8a2380b18bffe94b4b9cffbe?source=copy_link
 )
+* Tianai Bi - [Dandelion](https://www.notion.so/Force-II-Dandelion-31379b6c2a6080ea85a9c944d54e77b0?source=copy_link)
