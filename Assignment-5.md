@@ -2,3 +2,4 @@
 * Kelly Yang - [Five-pointed Star](https://www.notion.so/Week-5-Forces-2-311edbeee87f8063bdf2e2c6ce64b58c?source=copy_link)
 * Emily Jiang - [Too Close](https://www.notion.so/N-Assignment-5-Emily-Jiang-311e5994cbce805c9620c4bd89329115?source=copy_link)
 * Eric Zhang - [Spring](https://www.notion.so/Assignment-5-313eba48fec480e189c7ef0ab357de5c?source=copy_link)
+* Minnie Yu - [Flower Blooming](https://www.notion.so/Queen-of-the-Night-Flower-Blooming-312d458793cf80059142cce32f52a831?source=copy_link)
