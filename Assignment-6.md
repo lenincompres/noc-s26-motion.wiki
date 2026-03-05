@@ -5,3 +5,4 @@
 * Emily Jiang - [Harmony balls](https://www.notion.so/N-Assignment-6-Emily-Jiang-31ae5994cbce805a9af6e297ace7d8a2?source=copy_link)
 * Clara Yue - [Follow The Leader!](https://www.notion.so/6-Follow-The-Leader-The-OOGLY-MOOGLYS-EP-2-31a8291e505c800886f3c1132a239739?source=copy_link)
 * Ariel Liu - [Im watching u](https://www.notion.so/Ariel-week6-assignment-31a36cec8a2380f39989e6c1c547c6ce?source=copy_link)
+* Minhao Chen - [star system +](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
