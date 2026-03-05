@@ -8,3 +8,4 @@
 * Minhao Chen - [star system +](https://www.notion.so/3046f9c73d0b8068b0d5e54213fff16d?source=copy_link)
 * Tianai Bi - [Pendulum Wave](https://www.notion.so/Oscillation-Pendulum-Wave-31a79b6c2a60805297aed2883554fc13?source=copy_link)
 * Siyeon - [Breathe](https://www.notion.so/Typelife-assignment-6-31a2b634b47b80ba9f4bd7be84e7af9c)
+* Theodore Hua - [Square grids](https://ubiquitous-teal-462.notion.site/Assignment-6-Square-grids-31a115d83370801294ffeb4454d87e84)
