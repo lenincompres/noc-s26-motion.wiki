@@ -10,3 +10,4 @@
 * Siyeon - [Typelife](https://www.notion.so/Typelife-assignment-6-31a2b634b47b80ba9f4bd7be84e7af9c)
 * Theodore Hua - [Square grids](https://ubiquitous-teal-462.notion.site/Assignment-6-Square-grids-31a115d83370801294ffeb4454d87e84)
 * Genesis - [metallic paper](https://www.notion.so/Quad-Art-inspo-31a82bfdb16b80a18652e3b7fc828823?source=copy_link)
+* Eric - [cannon](https://www.notion.so/Assignment-5-31beba48fec4807092c4cd2fb1885806?source=copy_link)
