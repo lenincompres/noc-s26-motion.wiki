@@ -9,3 +9,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Kelly - [Blooming Garden](https://www.notion.so/Week-7-Simulation-Project-321edbeee87f8088956cf23efade7fbd?source=copy_link)
 * Eric - [Polar Flowers](https://www.notion.so/Simulation-Project-321eba48fec480e4bda0c987cc1bcc60?source=copy_link)
 * Ariel - [ShhIm watching u](https://www.notion.so/Ariel-Simulation-Project-31b36cec8a238027b42ee7276324a8e8?source=copy_link)
+* Clara - [BLUEGRASS](https://www.notion.so/7-BLUEGRASS-SIMULATION-PROJECT-3218291e505c80dba4fcf8ad2560c994?source=copy_link)
