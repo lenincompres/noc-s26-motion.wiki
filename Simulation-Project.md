@@ -8,3 +8,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Emily - [3D Knife by Harmony Balls](https://www.notion.so/N-Assignment-7-Emily-Jiang-321e5994cbce80a1a27be4c8536d8e93?source=copy_link)
 * Kelly - [Blooming Garden](https://www.notion.so/Week-7-Simulation-Project-321edbeee87f8088956cf23efade7fbd?source=copy_link)
 * Eric - [Polar Flowers](https://www.notion.so/Simulation-Project-321eba48fec480e4bda0c987cc1bcc60?source=copy_link)
+* Ariel - [ShhIm watching u](https://www.notion.so/Ariel-Simulation-Project-31b36cec8a238027b42ee7276324a8e8?source=copy_link)
