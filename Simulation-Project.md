@@ -10,3 +10,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Eric - [Polar Flowers](https://www.notion.so/Simulation-Project-321eba48fec480e4bda0c987cc1bcc60?source=copy_link)
 * Ariel - [ShhIm watching u](https://www.notion.so/Ariel-Simulation-Project-31b36cec8a238027b42ee7276324a8e8?source=copy_link)
 * Clara - [BLUEGRASS](https://www.notion.so/7-BLUEGRASS-SIMULATION-PROJECT-3218291e505c80dba4fcf8ad2560c994?source=copy_link)
+* Minnie - [Beaded Curtain](https://www.notion.so/Simulation-Project-Beaded-Curtain-31fd458793cf8023a6b3ea91fa706268?source=copy_link)
