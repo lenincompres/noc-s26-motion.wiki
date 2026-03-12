@@ -6,3 +6,4 @@ Here are the **[project documentation and presentation guidelines](https://githu
 * Sam - [Dodge the balls 3D](https://slime-horse-099.notion.site/Midterm-Methods-of-Motion-320cc20f81df806bbfc6dec73c360478?source=copy_link)
 * Victoria - [Orbiting Particles](https://www.notion.so/Orbiting-Particles-320adab656c18022a87feb2057a8ef78?source=copy_link)
 * Emily - [3D Knife by Harmony Balls](https://www.notion.so/N-Assignment-7-Emily-Jiang-321e5994cbce80a1a27be4c8536d8e93?source=copy_link)
+* Kelly - [Blooming Garden](https://www.notion.so/Week-7-Simulation-Project-321edbeee87f8088956cf23efade7fbd?source=copy_link)
