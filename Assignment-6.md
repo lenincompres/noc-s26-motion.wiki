@@ -11,3 +11,4 @@
 * Theodore Hua - [Square grids](https://ubiquitous-teal-462.notion.site/Assignment-6-Square-grids-31a115d83370801294ffeb4454d87e84)
 * Genesis - [metallic paper](https://www.notion.so/Quad-Art-inspo-31a82bfdb16b80a18652e3b7fc828823?source=copy_link)
 * Eric - [cannon](https://www.notion.so/Assignment-5-31beba48fec4807092c4cd2fb1885806?source=copy_link)
+* Victoria Belandria - [Experimentation, inspired by MoMA paintings](https://www.notion.so/Oscillations-32cadab656c180dea130d18aad16f959?source=copy_link)
