@@ -7,3 +7,4 @@
 * [Assignment 5](Assignment-5) - forces 2
 * [Assignment 6](Assignment-6) - oscillation
 * [Simulation Project](Simulation-Project)
+* [Assignment 7](Assignment-7) - particles
