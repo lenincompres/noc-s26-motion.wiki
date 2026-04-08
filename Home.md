@@ -8,3 +8,4 @@
 * [Assignment 6](Assignment-6) - oscillation
 * [Simulation Project](Simulation-Project)
 * [Assignment 7](Assignment-7) - particles
+* [Assignment 8](Assignment-8) - agents
