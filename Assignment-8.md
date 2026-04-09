@@ -5,3 +5,5 @@ Sam LaChapelle - [Fish That Move Around](https://slime-horse-099.notion.site/Fis
 Minnie Yu - [Floating Bubbles](https://www.notion.so/Autonomous-agents-Floating-bubbles-33dd458793cf80d28ec5d916822afc68?source=copy_link)
 
 Emily Jiang - [Fruit Flock Simulation](https://www.notion.so/N-Assignment-8-Emily-Jiang-33de5994cbce80b3a302d661442731c4?source=copy_link)
+
+Ariel Liu - [Starfaces](https://www.notion.so/Ariel-week-8-assignment-33d36cec8a2380249e42e8bd098760ab?source=copy_link)
