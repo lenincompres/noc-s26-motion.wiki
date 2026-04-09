@@ -7,3 +7,5 @@ Minnie Yu - [Floating Bubbles](https://www.notion.so/Autonomous-agents-Floating-
 Emily Jiang - [Fruit Flock Simulation](https://www.notion.so/N-Assignment-8-Emily-Jiang-33de5994cbce80b3a302d661442731c4?source=copy_link)
 
 Ariel Liu - [Starfaces](https://www.notion.so/Ariel-week-8-assignment-33d36cec8a2380249e42e8bd098760ab?source=copy_link)
+
+Clara Yue - [The Crows Found a Clue](https://www.notion.so/9-The-Crows-Found-a-Clue-Agents-33d8291e505c80e6bb95fb978558e963?source=copy_link)
