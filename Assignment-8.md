@@ -3,3 +3,5 @@ Your Name - [Assignment Title](https://github.com/lenincompres/noc-syllabus-s26/
 Sam LaChapelle - [Fish That Move Around](https://slime-horse-099.notion.site/Fish-That-Move-33ccc20f81df808b8290c0b3da29feb9?source=copy_link)
 
 Minnie Yu - [Floating Bubbles](https://www.notion.so/Autonomous-agents-Floating-bubbles-33dd458793cf80d28ec5d916822afc68?source=copy_link)
+
+Emily Jiang - [Fruit Flock Simulation](https://www.notion.so/N-Assignment-8-Emily-Jiang-33de5994cbce80b3a302d661442731c4?source=copy_link)
