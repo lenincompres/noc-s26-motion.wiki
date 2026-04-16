@@ -14,3 +14,5 @@ Theodore Hua - [Brain Simulation](https://ubiquitous-teal-462.notion.site/Propos
 
 Eric Zhang - [Untitled](https://www.notion.so/Final-Project-Proposal-344eba48fec480988587d569a3e1c7a4?source=copy_link)
 
+Ariel Liu - [The Constellation](https://www.notion.so/Final-Project-Proposal-34436cec8a2380e0a0fef0abd15b2a92?source=copy_link)
+
