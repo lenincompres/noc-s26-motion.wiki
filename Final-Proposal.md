@@ -5,3 +5,5 @@ Minnie Yu - [Where Water Flows](https://docs.google.com/presentation/d/1HTo7Ntrt
 Kelly Yang - [Magic Lab](https://www.notion.so/Week-11-Final-Project-Proposal-342edbeee87f80cab98ad9263be9021f?source=copy_link)
 
 Emily Jiang - [Brain Drain](https://www.notion.so/N-Final-Project-Proposal-344e5994cbce80ecb08edcb0cfa465c8?source=copy_link)
+
+Tianai Bi - [The Dandelion's Poem](https://www.notion.so/Final-Proposal-The-Dandelion-s-Poem-34479b6c2a6080cca813fcb9400e6cd0?source=copy_link)
