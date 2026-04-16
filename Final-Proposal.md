@@ -7,3 +7,5 @@ Kelly Yang - [Magic Lab](https://www.notion.so/Week-11-Final-Project-Proposal-34
 Emily Jiang - [Brain Drain](https://www.notion.so/N-Final-Project-Proposal-344e5994cbce80ecb08edcb0cfa465c8?source=copy_link)
 
 Tianai Bi - [The Dandelion's Poem](https://www.notion.so/Final-Proposal-The-Dandelion-s-Poem-34479b6c2a6080cca813fcb9400e6cd0?source=copy_link)
+
+Clara Yue 
