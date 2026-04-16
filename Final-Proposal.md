@@ -16,3 +16,5 @@ Eric Zhang - [Untitled](https://www.notion.so/Final-Project-Proposal-344eba48fec
 
 Ariel Liu - [The Constellation](https://www.notion.so/Final-Project-Proposal-34436cec8a2380e0a0fef0abd15b2a92?source=copy_link)
 
+Victoria Belandria - [Two options: help!!](https://www.notion.so/Ideas-for-Final-Project-344adab656c180b48347f562d7505dbc?source=copy_link)
+
