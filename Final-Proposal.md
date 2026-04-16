@@ -11,3 +11,6 @@ Tianai Bi - [The Dandelion's Poem](https://www.notion.so/Final-Proposal-The-Dand
 Clara Yue - [Untitled](https://docs.google.com/presentation/d/1f57VLqInpLKW6LHAXxCjgCHoWJyWV-StYGXJi01itrA/edit?usp=sharing)
 
 Theodore Hua - [Brain Simulation](https://ubiquitous-teal-462.notion.site/Proposal-Brain-Simulation-33d115d8337080d58474ffc2a4a19f33?source=copy_link)
+
+Eric Zhang - [Untitled] (https://www.notion.so/Final-Project-Proposal-344eba48fec480988587d569a3e1c7a4?source=copy_link)
+
