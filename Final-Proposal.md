@@ -18,3 +18,5 @@ Ariel Liu - [The Constellation](https://www.notion.so/Final-Project-Proposal-344
 
 Victoria Belandria - [Two options: help!!](https://www.notion.so/Ideas-for-Final-Project-344adab656c180b48347f562d7505dbc?source=copy_link)
 
+Genesis [Holograma Inspo](https://www.notion.so/My-Hologram-35282bfdb16b80a18c8af2183e4583fe?source=copy_link)
+
