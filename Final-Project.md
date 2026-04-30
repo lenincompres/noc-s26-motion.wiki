@@ -8,4 +8,4 @@
 * Tianai - [The Dandelion's Poem](https://www.notion.so/Final-Project-The-Dandelion-s-Poem-35279b6c2a608044aba5ff9c6d4c8628?source=copy_link)
 * Theodore Hua - [Brain Vibe](https://ubiquitous-teal-462.notion.site/Final-Project-Brain-Simulation-352115d8337080da91c7ccb6f7985f03?source=copy_link)
 * CLARA YUE - [THE MOOGLYSPHERE](https://www.notion.so/THE-MOOGLYSPHERE-FINAL-PROJECT-3528291e505c8047a4cfc0d752629c64?source=copy_link)
-
+* Eric Zhang -[Untitled}(https://www.notion.so/Final-Project-352eba48fec48051b54bea1594e4457b)
