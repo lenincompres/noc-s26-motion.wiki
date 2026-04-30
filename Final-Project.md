@@ -1,5 +1,5 @@
 * Name - [Project Title](project url)
-* Sam - [Study in the Rain](https://docs.google.com/presentation/d/1bZmTFAm3ztUAmXYxczfHzdGeiRsdjXIr5yh7LUOFk04/edit?usp=sharing)
+* Sam - [Study in the Rain](https://slime-horse-099.notion.site/Studying-in-the-Rain-340cc20f81df800ba392e454d0b35b16?source=copy_link)
 * Emily - [Brain Drain](https://www.notion.so/N-Final-Project-Brain-Drain-351e5994cbce80419175dfb7fbd105be?source=copy_link)
 * Minnie - [Where Water Flows](https://docs.google.com/presentation/d/1sot9ryo1A94LqW6CHvE__nxg3e-GKzjnv1iNkI17DD4/edit?usp=sharing)
 * Kelly - [Magic Lab](https://www.notion.so/Final-Project-Presentation-352edbeee87f80328730e1b1033ccd32?source=copy_link)
