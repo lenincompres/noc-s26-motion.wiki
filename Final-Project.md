@@ -10,3 +10,4 @@
 * CLARA YUE - [THE MOOGLYSPHERE](https://www.notion.so/THE-MOOGLYSPHERE-FINAL-PROJECT-3528291e505c8047a4cfc0d752629c64?source=copy_link)
 * Eric Zhang -[Untitled](https://www.notion.so/Final-Project-352eba48fec48051b54bea1594e4457b)
 * Genesis [Hologram](https://www.notion.so/My-Hologram-35282bfdb16b80a18c8af2183e4583fe?source=copy_link)
+* Minhao Chen - [Warm Sun, Cold Moon](https://www.notion.so/3546f9c73d0b8069bec4d6c75347447c?source=copy_link)
