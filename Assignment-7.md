@@ -8,3 +8,4 @@ Your Name - [Assignment Title](https://github.com/lenincompres/noc-syllabus-s26/
 * Ariel Liu - [Starfaces](https://www.notion.so/Ariel-week-7-assignment-33636cec8a238029a963c3ba6011bd0b?source=copy_link)
 * Tianai Bi - [Shattered Poem](https://www.notion.so/Particle-Systems-Shattered-Poem-33679b6c2a6080408a8eea5bb6a31a6c?source=copy_link)
 * Theodore Hua - [This is fine](https://ubiquitous-teal-462.notion.site/Assignment-6-This-is-fine-33d115d833708048b765d313d03d9a51?source=copy_link)
+* Victoria - [Rain](https://www.notion.so/Particle-System-354adab656c18083af9de49370a33b2d?source=copy_link)
